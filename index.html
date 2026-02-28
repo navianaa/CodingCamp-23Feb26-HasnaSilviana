@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Company Profile</title>
+    <link rel="stylesheet" href="CSS/Style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>My Company</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Our Profile</a></li>
+        </ul>
+    </nav>
+
+    <section class="banner">
+        <h1 id="welcome">Hi!</h1>
+    </section>
+
+    <section class="about">
+        <h2>About Company</h2>
+        <p>This company focuses on digital innovation and software solutions.</p>
+    </section>
+
+    <section class="vision">
+        <h2>Vision & Mission</h2>
+        <p>Vision: To become leading tech company.</p>
+        <p>Mission: Deliver quality digital products.</p>
+    </section>
+
+    <section class="message">
+        <h2>Message Us</h2>
+        <form id="messageForm">
+            <input type="text" id="name" placeholder="Your Name"><br>
+            <input type="date" id="birthMonth" placeholder="Tanggal Lahir"><br>
+            <label>Gender:</label><br>
+
+            <input type="radio" id="male" name="gender" value="Laki-laki">
+            <label for="male">Laki-laki</label>
+
+            <input type="radio" id="female" name="gender" value="Perempuan">
+            <label for="female">Perempuan</label>
+
+            <input type="email" id="email" placeholder="Your Email"><br>
+            <input type="text" id="phone" placeholder="Your Phone"><br>
+            <textarea id="messageText" placeholder="Your Message"></textarea><br>
+            <button type="submit">Submit</button>
+        </form>
+
+        <div id="result"></div>
+    </section>
+
+    <script src="JS/Script.js"></script>
+</body>
+
+
+</html>

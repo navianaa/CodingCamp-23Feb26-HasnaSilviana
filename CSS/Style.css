@@ -1,0 +1,121 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+nav {
+    background: #333;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.banner {
+    background: lightgray;
+    padding: 50px;
+    text-align: center;
+}
+
+section {
+    padding: 30px;
+}
+
+form input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+button {
+    padding: 10px;
+    background: blue;
+    color: white;
+    border: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.message {
+    background: #e6e6e6;
+    padding: 40px;
+}
+
+.message h2 {
+    margin-bottom: 20px;
+}
+
+/* 2 kolom */
+.message form {
+    width: 48%;
+    float: left;
+}
+
+#result {
+    width: 48%;
+    float: right;
+    border: 1px solid #999;
+    background: #fff;
+    padding: 15px;
+    min-height: 250px;
+}
+
+/* Input khusus message */
+.message input[type="text"],
+.message input[type="email"],
+.message input[type="date"],
+.message textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #999;
+    border-radius: 4px;
+}
+
+/* Button */
+.message button {
+    width: 100%;
+    padding: 10px;
+    background: #c37c7c;
+    border: 1px solid #999;
+    cursor: pointer;
+}
+
+.message button:hover {
+    background: #ba5858;
+}
+
+/* Clear float */
+.message::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Responsive khusus message */
+@media (max-width: 768px) {
+
+    .message form,
+    #result {
+        width: 100%;
+        float: none;
+    }
+}
